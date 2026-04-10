@@ -1,0 +1,5 @@
+{
+  "name": "尾餐侠 (Meal Knight)",
+  "description": "一个专注于余量餐品发现的移动Web应用，连接餐饮商家与消费者，减少食物浪费。",
+  "requestFramePermissions": ["geolocation"]
+}

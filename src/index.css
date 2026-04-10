@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-brand: #006644; /* TGTG Green */
+  --color-brand-light: #e6f0ec;
+  --color-trust: #2E86AB;
+  --color-safety: #06A77D;
+  --color-warning: #F18F01;
+  --color-ink: #2D3436;
+  --color-muted: #636E72;
+  --color-subtle: #94A3B8;
+  --color-surface: #F9FAFB;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  /* shadcn variables */
+  --color-background: white;
+  --color-foreground: #2D3436;
+  --color-card: white;
+  --color-card-foreground: #2D3436;
+  --color-popover: white;
+  --color-popover-foreground: #2D3436;
+  --color-primary: #006644;
+  --color-primary-foreground: white;
+  --color-secondary: #F7F7F7;
+  --color-secondary-foreground: #2D3436;
+  --color-muted-bg: #F7F7F7;
+  --color-muted-foreground: #636E72;
+  --color-accent: #F7F7F7;
+  --color-accent-foreground: #2D3436;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: white;
+  --color-border: #e5e7eb;
+  --color-input: #e5e7eb;
+  --color-ring: #FF6B35;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
